@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Canteen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>🍴 Smart Canteen</h2>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="order.html">My Order</a>
+</nav>
+
+<section class="hero">
+    <h1>Welcome to Smart Canteen</h1>
+    <p>Order your favourite food quickly and easily.</p>
+    <a href="menu.html">
+        <button>View Menu</button>
+    </a>
+</section>
+
+<section class="info">
+    <h2>Why Smart Canteen?</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>⚡ Fast Ordering</h3>
+            <p>Place your food order without waiting in a long queue.</p>
+        </div>
+
+        <div class="card">
+            <h3>🍕 Easy Menu</h3>
+            <p>Choose your favourite food from our digital menu.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧾 Simple Billing</h3>
+            <p>See your order and total amount instantly.</p>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Canteen - Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>🍴 Smart Canteen</h2>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="order.html">My Order</a>
+</nav>
+
+<h1 class="page-title">🍔 Our Menu</h1>
+
+<div class="menu">
+
+    <div class="food">
+        <h2>🍕 Pizza</h2>
+        <p>Cheese Pizza</p>
+        <h3>₹120</h3>
+        <button onclick="addItem('Pizza', 120)">Add to Order</button>
+    </div>
+
+    <div class="food">
+        <h2>🍔 Burger</h2>
+        <p>Veg Burger</p>
+        <h3>₹80</h3>
+        <button onclick="addItem('Burger', 80)">Add to Order</button>
+    </div>
+
+    <div class="food">
+        <h2>🍟 French Fries</h2>
+        <p>Crispy French Fries</p>
+        <h3>₹60</h3>
+        <button onclick="addItem('French Fries', 60)">Add to Order</button>
+    </div>
+
+    <div class="food">
+        <h2>🥪 Sandwich</h2>
+        <p>Veg Sandwich</p>
+        <h3>₹70</h3>
+        <button onclick="addItem('Sandwich', 70)">Add to Order</button>
+    </div>
+
+    <div class="food">
+        <h2>🥤 Juice</h2>
+        <p>Fresh Fruit Juice</p>
+        <h3>₹50</h3>
+        <button onclick="addItem('Juice', 50)">Add to Order</button>
+    </div>
+
+    <div class="food">
+        <h2>🍚 Fried Rice</h2>
+        <p>Vegetable Fried Rice</p>
+        <h3>₹100</h3>
+        <button onclick="addItem('Fried Rice', 100)">Add to Order</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Canteen - My Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>🍴 Smart Canteen</h2>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="order.html">My Order</a>
+</nav>
+
+<h1 class="page-title">📋 My Order</h1>
+
+<div class="order-box">
+
+    <div id="orderList"></div>
+
+    <h2>Total: ₹<span id="total">0</span></h2>
+
+    <button onclick="placeOrder()">Place Order</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
